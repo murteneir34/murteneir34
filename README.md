@@ -1,16 +1,29 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**murteneir34/murteneir34** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm murteneir34 👋
 
-Here are some ideas to get you started:
+### Curious mind · builder in progress
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Exploring ideas, learning by making, and sharing the journey here.
+
+</div>
+
+---
+
+### A little about this space
+
+This profile is a growing collection of projects, experiments, and things I learn along the way. I’m just getting started—more soon.
+
+### What you’ll find here
+
+- 🛠️ Projects taking shape
+- 🧪 Small experiments and new ideas
+- 🌱 Notes from the learning process
+
+---
+
+<div align="center">
+
+**Thanks for stopping by.** ✨
+
+</div>
